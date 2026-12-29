@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="68" viewBox="0 0 420 68" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title>Walk through my projects in the portfolio</title><style>.f-bg{fill:#fbfbfa}.s-bg{stroke:#fbfbfa}.f-ink{fill:#0b0e14}.s-ink{stroke:#0b0e14}.f-ink2{fill:#454d5c}.s-ink2{stroke:#454d5c}.f-dim{fill:#6b7382}.s-dim{stroke:#6b7382}.f-rule{fill:#dde0e6}.s-rule{stroke:#dde0e6}.f-dot{fill:#cfd3da}.s-dot{stroke:#cfd3da}.f-flash{fill:#0b0e14}.s-flash{stroke:#0b0e14}.f-blue{fill:#0a5cf5}.s-blue{stroke:#0a5cf5}@media (prefers-reduced-motion:no-preference){
+.req{animation:hit 9s ease-out infinite both}
+.ring{animation:ring 9s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.blink{animation:blink 1.6s steps(1) infinite}
+.sweep{animation:sweep 7s linear infinite}}
+.ring{opacity:0}
+@keyframes hit{0%,6%{stroke:#6b7382}11%{stroke:#0b0e14}22%,100%{stroke:#cfd3da}}
+@keyframes ring{0%,10%{opacity:0;transform:scale(1)}12%{opacity:1}30%{opacity:0;transform:scale(9)}100%{opacity:0}}
+@keyframes blink{50%{opacity:.2}}
+@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(320px)}}</style><rect width="420" height="68" class="f-bg"/><rect x="0.0" y="0.0" width="420.0" height="68.0" class="f-blue" /><text x="210.0" y="42" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">Walk through my projects</text></svg>
