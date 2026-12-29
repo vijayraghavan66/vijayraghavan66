@@ -12,7 +12,7 @@ Also: [CurlLite, an API client in Java](https://github.com/vijayraghavan66/API_H
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/stack-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img alt="Technology: Languages: Java, Python, TypeScript, JavaScript, Kotlin. Frameworks: Spring Boot, FastAPI, Next.js, Jetpack Compose, Three.js, Jersey. Data: PostgreSQL, Redis, SQLite, H2, MySQL. Tooling: Maven, Docker, Testcontainers, JUnit 5, Playwright, GitHub Actions, FFmpeg" src="assets/stack-light.svg" width="100%"></picture>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/telemetry-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/telemetry-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg"><img alt="27 contributions, 15 commits, 16 public repositories, 0 stars, 0 followers" src="assets/telemetry-light.svg" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/telemetry-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/telemetry-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg"><img alt="28 contributions, 16 commits, 16 public repositories, 0 stars, 0 followers" src="assets/telemetry-light.svg" width="100%"></picture>
 
 #### Latest commits
 
